@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sella Sales</title>
+  <title>Sella: live demo</title>
+  <meta name="description" content="Live demo of Sella, an AI sales assistant prototype, running on a demo clothing store." />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://sella-agent.onrender.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./demo.css">
-  <script src="./demo.js" defer></script>
+  <link rel="stylesheet" href="/demo.css">
+  <script src="/demo.js" defer></script>
 </head>
 <body>
   <div id="langToggle" class="lang-toggle" role="group" aria-label="Language / Idioma">
@@ -20,7 +24,7 @@
   <div id="chat">
     <div class="header">
       <div class="avatar">
-        <svg width="26" height="26" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-hidden="true" width="26" height="26" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M2 7C2 4.24 4.24 2 7 2H29C31.76 2 34 4.24 34 7V23C34 25.76 31.76 28 29 28H13L4 37V28C2.9 28 2 27.1 2 26V7Z" fill="url(#demoG)"/>
           <path d="M11 15L16 20L23 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
           <circle cx="45" cy="9"  r="8.5" fill="#7c8cff"/>
@@ -38,29 +42,27 @@
         <div class="header-title">Sella Sales</div>
         <div class="header-subtitle">
           <span class="dot"></span>
-          Guided e-commerce demo
+          <span id="subtitleText">Demo clothing store</span>
         </div>
       </div>
     </div>
 
-    <div id="messages">
+    <div id="messages" role="log" aria-live="polite">
       <div class="empty-state" id="emptyState">
         <h2>How can I help?</h2>
         <p>
-          This demo shows how a store turns a buying-intent question into a concrete
-          recommendation and guides the customer to checkout.
+          Ask like a shopper would. Sella recommends a product from a demo store and hands you a checkout link.
         </p>
         <div class="quick-actions">
-          <button class="chip" onclick="sendPreset('I want a winter jacket')">I want a winter jacket</button>
-          <button class="chip" onclick="sendPreset('Do you ship?')">Do you ship?</button>
-          
+          <button type="button" class="chip">I want a winter jacket</button>
+          <button type="button" class="chip">A hoodie under $50</button>
         </div>
       </div>
     </div>
 
     <div id="inputArea">
-      <input id="input" placeholder="Type as a customer..." />
-      <button class="send-btn" onclick="send()">Send</button>
+      <input id="input" type="text" maxlength="600" autocomplete="off" placeholder="Type a message" aria-label="Message" />
+      <button type="button" class="send-btn">Send</button>
     </div>
   </div>
 </body>

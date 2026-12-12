@@ -25,7 +25,7 @@ Only part of this was built. The next two sections separate what exists from wha
 - **Demonstration catalog**: a fictional clothing store (`catalog/demo-store`), with products and store policies. No real store is connected.
 - **Product recommendations** drawn only from that catalog.
 - **Simulated checkout**: the assistant hands over a link to a demo checkout page (`public/demo-checkout.html`). No order is created and no payment is taken.
-- **Chat server, first version** (`server/`, March–April 2026): Node.js and Express, with rule-based product matching; its earliest version also used an OpenAI model as a fallback.
+- **Chat server, first version** (`server/`, March–April 2026): Node.js and Express, with rule-based product matching; its earliest version also used an OpenAI model as a fallback. It is kept for reference and is no longer deployed: the site in `public/` is served as static files, and the demo talks to the June backend.
 - **Agent backend, June 2026**: a Claude-based backend in a separate repository, which the demo calls from June onward.
 
 ## What was not built

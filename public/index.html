@@ -3,28 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sella — AI Sales Agent</title>
-  <meta name="description" content="AI agent that converts WhatsApp conversations into sales. Built for e-commerce." />
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <title>Sella: AI Sales Assistant Prototype</title>
+  <meta name="description" content="Sella is an AI sales assistant prototype for e-commerce. It turns a shopper's question into one product recommendation and a checkout link. Try the live demo." />
+  <link rel="canonical" href="https://sellahq.com/" />
+  <link rel="alternate" hreflang="en" href="https://sellahq.com/" />
+  <link rel="alternate" hreflang="es" href="https://sellahq.com/?lang=es" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="theme-color" content="#0d0b1a" />
+  <meta name="author" content="Facundo Franco" />
 
   <!-- Open Graph -->
   <meta property="og:type"        content="website" />
-  <meta property="og:url"         content="https://whatsapp-sales.vercel.app/" />
-  <meta property="og:title"       content="Sella — AI Sales Agent" />
-  <meta property="og:description" content="AI agent that converts WhatsApp conversations into sales. Built for e-commerce." />
-  <meta property="og:image"       content="https://whatsapp-sales.vercel.app/og-image.png" />
+  <meta property="og:site_name"   content="Sella" />
+  <meta property="og:url"         content="https://sellahq.com/" />
+  <meta property="og:title"       content="Sella: AI Sales Assistant Prototype" />
+  <meta property="og:description" content="An AI assistant that turns a shopper's question into one product recommendation and a checkout link. Try the live demo." />
+  <meta property="og:image"       content="https://sellahq.com/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="Sella: convert high-intent chats into purchases" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:site"        content="@sella_app" />
-  <meta name="twitter:title"       content="Sella — AI Sales Agent" />
-  <meta name="twitter:description" content="AI agent that converts WhatsApp conversations into sales. Built for e-commerce." />
-  <meta name="twitter:image"       content="https://whatsapp-sales.vercel.app/og-image.png" />
+  <meta name="twitter:title"       content="Sella: AI Sales Assistant Prototype" />
+  <meta name="twitter:description" content="An AI assistant that turns a shopper's question into one product recommendation and a checkout link. Try the live demo." />
+  <meta name="twitter:image"       content="https://sellahq.com/og-image.jpg" />
 
+  <link rel="preconnect" href="https://sella-agent.onrender.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./index.css">
+  <link rel="stylesheet" href="/index.css">
 </head>
 <body>
 
@@ -36,8 +46,8 @@
 
   <nav class="nav">
     <div class="nav-inner">
-      <a class="nav-logo" href="/">
-        <svg class="logo-mark" width="34" height="34" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <a class="nav-logo" href="/" aria-label="Sella home">
+        <svg aria-hidden="true" class="logo-mark" width="34" height="34" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M2 7C2 4.24 4.24 2 7 2H29C31.76 2 34 4.24 34 7V23C34 25.76 31.76 28 29 28H13L4 37V28C2.9 28 2 27.1 2 26V7Z" fill="url(#navG)"/>
           <path d="M11 15L16 20L23 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
           <circle cx="45" cy="9"  r="8.5" fill="#7c8cff"/>
@@ -52,85 +62,89 @@
         </svg>
         <span class="logo-name">Sella</span>
       </a>
-      <a class="nav-cta" href="https://calendly.com/facundofn1906/30min" target="_blank" rel="noopener" data-i18n="cta_book">Book a call</a>
+      <a class="nav-cta" href="https://facundofranco.com" target="_blank" rel="noopener" data-i18n="nav_builder">Built by Facundo Franco</a>
     </div>
   </nav>
 
-  <div class="container">
+  <main class="container">
 
     <section class="hero">
-      <div class="eyebrow" data-i18n="hero_eyebrow">AI Sales Agent</div>
+      <div class="eyebrow" data-i18n="hero_eyebrow">AI Sales Assistant · Prototype, 2026</div>
       <h1 data-i18n="hero_h1">Convert high-intent chats into <span class="highlight">purchases</span></h1>
-      <p class="sub" data-i18n="hero_sub">Your customers are already asking what to buy. We turn those chats into checkouts — automatically.</p>
+      <p class="sub" data-i18n="hero_sub">A prototype assistant that turns a shopper's question into one clear recommendation and a checkout link. Try it below with a demo clothing store.</p>
       <div class="cta-row">
-        <a class="btn" href="./demo.html" target="_blank" data-i18n="hero_btn_demo">Try demo (60s)</a>
+        <a class="btn" href="#demo" data-i18n="hero_btn_demo">Try the live demo</a>
       </div>
     </section>
 
     <section class="section">
-      <h2 data-i18n="s1_h2">Where you're losing sales</h2>
+      <h2 data-i18n="s1_h2">The problem</h2>
       <ul>
-        <li data-i18n="prob_li1">Customers ask for a product and get a category link, not an answer</li>
-        <li data-i18n="prob_li2">No follow-up when they hesitate — and high-intent buyers drop</li>
-        <li data-i18n="prob_li3">You lose sales from traffic you already paid for</li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <h2 data-i18n="s2_h2">What this does for your store</h2>
-      <ul>
-        <li data-i18n="s2_li1">Converts more WhatsApp and website chats into purchases</li>
-        <li data-i18n="s2_li2">Recommends exact products instead of generic categories</li>
-        <li data-i18n="s2_li3">Keeps the conversation moving until checkout</li>
-        <li data-i18n="s2_li4">Handles objections like price, sizing, and shipping without killing momentum</li>
+        <li data-i18n="prob_li1">Shoppers ask for a product and get a category link instead of an answer</li>
+        <li data-i18n="prob_li2">When they hesitate, nobody follows up, and ready-to-buy customers leave</li>
+        <li data-i18n="prob_li3">Stores lose sales from traffic they already paid for</li>
       </ul>
     </section>
 
     <section class="section">
       <h2 data-i18n="s3_h2">How it works</h2>
-      <ul>
-        <li data-i18n="s3_li1">Customer asks for a product</li>
-        <li data-i18n="s3_li2">It asks 1–2 quick questions</li>
-        <li data-i18n="s3_li3">It recommends 2–3 specific products and handles objections</li>
-        <li data-i18n="s3_li4">It pushes the customer to checkout</li>
-      </ul>
-      <p data-i18n="s3_close"><strong>Built to close, not to chat.</strong></p>
+      <ol class="steps">
+        <li data-i18n="s3_li1">The shopper says what they're looking for</li>
+        <li data-i18n="s3_li2">Sella asks one or two quick questions</li>
+        <li data-i18n="s3_li3">It recommends one specific product from the store's catalog, with its price</li>
+        <li data-i18n="s3_li4">It hands over a checkout link for the chosen color and size</li>
+      </ol>
+      <p class="section-close" data-i18n="s3_close"><strong>Built to close, not to chat.</strong></p>
     </section>
 
     <section class="section" id="demo">
-      <h2 data-i18n="demo_h2">Live Example</h2>
-      <p data-i18n="demo_p">Exactly how a customer goes from "I'm looking for a jacket" → checkout.</p>
+      <h2 data-i18n="demo_h2">Live demo</h2>
+      <p data-i18n="demo_p">This is the real assistant, running on a demo clothing store with six products. Ask for a winter jacket and follow it through to checkout. The checkout is simulated: no order is created and no payment is taken.</p>
       <div class="phone-mockup">
         <div class="phone-shell">
           <div class="phone-island"></div>
           <div class="phone-screen">
-            <iframe id="demoFrame" src="./demo.html" title="Live demo" scrolling="no"></iframe>
+            <iframe id="demoFrame" src="/demo.html" title="Sella live demo" scrolling="no"></iframe>
           </div>
           <div class="phone-home"></div>
         </div>
       </div>
+      <p class="demo-alt"><a href="/demo.html" target="_blank" rel="noopener" data-i18n="demo_fullscreen">Open the demo in a full window</a></p>
     </section>
 
-    <section class="section">
-      <h2 data-i18n="focus_h2">What we focus on</h2>
-      <p data-i18n="focus_p2">High-intent customers already asking about products — we convert the chats that should already be sales, without replacing your support team.</p>
-    </section>
-
-    <section class="section footer-cta">
-      <h2 data-i18n="cta_h2">See this on your store</h2>
-      <p data-i18n="cta_p">In 10 minutes I'll show you how this works with your products and your current chat flow.</p>
-      <p data-i18n="cta_core"><strong>If it doesn't clearly increase your conversion from chat, you don't move forward.</strong></p>
-      <div class="cta-row" style="justify-content:center;">
-        <a class="btn" href="https://calendly.com/facundofn1906/30min" target="_blank" rel="noopener" data-i18n="cta_book">Book a call</a>
+    <section class="section" id="about">
+      <h2 data-i18n="about_h2">About this project</h2>
+      <p data-i18n="about_p1">Sella was my first AI product, built between March and June 2026. While researching how online stores in Uruguay and Argentina sell through chat, I saw that most chatbots answered questions but did little to close a sale. I built this prototype and showed it to potential customers. It did not reach paying customers, and development stopped in June 2026.</p>
+      <div class="scope">
+        <div class="scope-col">
+          <h3 data-i18n="built_h3">Built</h3>
+          <ul>
+            <li data-i18n="built_li1">This landing page, in English and Spanish</li>
+            <li data-i18n="built_li2">The live web demo, powered by Claude, with streamed replies</li>
+            <li data-i18n="built_li3">A demo catalog and a simulated checkout page</li>
+          </ul>
+        </div>
+        <div class="scope-col">
+          <h3 data-i18n="planned_h3">Planned, not built</h3>
+          <ul class="muted-list">
+            <li data-i18n="planned_li1">WhatsApp and other messaging channels</li>
+            <li data-i18n="planned_li2">Connection to a real store's catalog</li>
+            <li data-i18n="planned_li3">Payments and order management</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="https://facundofranco.com" target="_blank" rel="noopener" data-i18n="about_btn">Visit facundofranco.com</a>
+        <a class="btn secondary" href="https://github.com/facundo-franco/Sella-AI#readme" target="_blank" rel="noopener" data-i18n="about_notes">Read the project notes</a>
       </div>
     </section>
 
-  </div>
+  </main>
 
   <footer class="footer">
     <div class="footer-inner">
-      <a class="footer-logo" href="/">
-        <svg width="26" height="26" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <a class="footer-logo" href="/" aria-label="Sella home">
+        <svg aria-hidden="true" width="26" height="26" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M2 7C2 4.24 4.24 2 7 2H29C31.76 2 34 4.24 34 7V23C34 25.76 31.76 28 29 28H13L4 37V28C2.9 28 2 27.1 2 26V7Z" fill="url(#footG)"/>
           <path d="M11 15L16 20L23 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
           <circle cx="45" cy="9"  r="8.5" fill="#7c8cff"/>
@@ -148,16 +162,10 @@
 
       <p class="footer-tagline" data-i18n="footer_tagline">Convert. Close. Repeat.</p>
 
-      <div class="footer-links">
-        <a class="footer-link" href="https://x.com/sella_app" target="_blank" rel="noopener" aria-label="X / Twitter">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.402 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.91-5.622Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          @sella_app
-        </a>
-        <a class="footer-link" href="https://linkedin.com/company/sella-ai" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          LinkedIn
-        </a>
-      </div>
+      <p class="footer-credit">
+        <span data-i18n="footer_credit">A prototype by</span>
+        <a class="footer-link" href="https://facundofranco.com" target="_blank" rel="noopener">Facundo Franco</a>
+      </p>
     </div>
   </footer>
 
@@ -166,120 +174,136 @@
       // Rioplatense Spanish (Uruguay/Argentina), voseo. English is the default.
       var I18N = {
         "__title__": {
-          en: "Sella — AI Sales Agent",
-          es: "Sella — Agente de Ventas con IA"
+          en: "Sella: AI Sales Assistant Prototype",
+          es: "Sella: prototipo de asistente de ventas con IA"
         },
-        "cta_book": {
-          en: "Book a call",
-          es: "Agendá una llamada"
+        "nav_builder": {
+          en: "Built by Facundo Franco",
+          es: "Hecho por Facundo Franco"
         },
         "hero_eyebrow": {
-          en: "AI Sales Agent",
-          es: "Agente de Ventas con IA"
+          en: "AI Sales Assistant · Prototype, 2026",
+          es: "Asistente de ventas con IA · Prototipo, 2026"
         },
         "hero_h1": {
           en: 'Convert high-intent chats into <span class="highlight">purchases</span>',
           es: 'Convertí chats con intención de compra en <span class="highlight">ventas</span>'
         },
         "hero_sub": {
-          en: "Your customers are already asking what to buy. We turn those chats into checkouts — automatically.",
-          es: "Tus clientes ya están preguntando qué comprar. Nosotros convertimos esos chats en ventas, automáticamente."
+          en: "A prototype assistant that turns a shopper's question into one clear recommendation and a checkout link. Try it below with a demo clothing store.",
+          es: "Un asistente prototipo que convierte la consulta de un cliente en una recomendación concreta y un link al checkout. Probalo más abajo con una tienda de ropa de demostración."
         },
         "hero_btn_demo": {
-          en: "Try demo (60s)",
-          es: "Probá la demo (60s)"
+          en: "Try the live demo",
+          es: "Probá la demo en vivo"
         },
         "s1_h2": {
-          en: "Where you're losing sales",
-          es: "Dónde estás perdiendo ventas"
+          en: "The problem",
+          es: "El problema"
         },
         "prob_li1": {
-          en: "Customers ask for a product and get a category link, not an answer",
-          es: "Te piden un producto y les mandás un link a una categoría, no una respuesta"
+          en: "Shoppers ask for a product and get a category link instead of an answer",
+          es: "El cliente pide un producto y recibe un link a una categoría en lugar de una respuesta"
         },
         "prob_li2": {
-          en: "No follow-up when they hesitate — and high-intent buyers drop",
-          es: "Nadie hace seguimiento cuando dudan — y los clientes con ganas de comprar se van"
+          en: "When they hesitate, nobody follows up, and ready-to-buy customers leave",
+          es: "Cuando duda, nadie hace seguimiento, y el cliente que estaba listo para comprar se va"
         },
         "prob_li3": {
-          en: "You lose sales from traffic you already paid for",
-          es: "Perdés ventas de tráfico que ya pagaste"
-        },
-        "s2_h2": {
-          en: "What this does for your store",
-          es: "Qué hace esto por tu tienda"
-        },
-        "s2_li1": {
-          en: "Converts more WhatsApp and website chats into purchases",
-          es: "Convierte más chats de WhatsApp y de la web en ventas"
-        },
-        "s2_li2": {
-          en: "Recommends exact products instead of generic categories",
-          es: "Recomienda productos exactos en vez de categorías genéricas"
-        },
-        "s2_li3": {
-          en: "Keeps the conversation moving until checkout",
-          es: "Mantiene la conversación avanzando hasta el checkout"
-        },
-        "s2_li4": {
-          en: "Handles objections like price, sizing, and shipping without killing momentum",
-          es: "Maneja objeciones como precio, talles y envíos sin frenar la compra"
+          en: "Stores lose sales from traffic they already paid for",
+          es: "Las tiendas pierden ventas de tráfico que ya pagaron"
         },
         "s3_h2": {
           en: "How it works",
           es: "Cómo funciona"
         },
         "s3_li1": {
-          en: "Customer asks for a product",
-          es: "El cliente pide un producto"
+          en: "The shopper says what they're looking for",
+          es: "El cliente cuenta qué está buscando"
         },
         "s3_li2": {
-          en: "It asks 1–2 quick questions",
-          es: "Hace 1–2 preguntas rápidas"
+          en: "Sella asks one or two quick questions",
+          es: "Sella hace una o dos preguntas rápidas"
         },
         "s3_li3": {
-          en: "It recommends 2–3 specific products and handles objections",
-          es: "Recomienda 2–3 productos específicos y maneja las objeciones"
+          en: "It recommends one specific product from the store's catalog, with its price",
+          es: "Recomienda un producto concreto del catálogo de la tienda, con su precio"
         },
         "s3_li4": {
-          en: "It pushes the customer to checkout",
-          es: "Empuja al cliente al checkout"
+          en: "It hands over a checkout link for the chosen color and size",
+          es: "Pasa el link al checkout con el color y el talle elegidos"
         },
         "s3_close": {
           en: "<strong>Built to close, not to chat.</strong>",
           es: "<strong>Hecho para cerrar, no para chatear.</strong>"
         },
         "demo_h2": {
-          en: "Live Example",
-          es: "Ejemplo en vivo"
+          en: "Live demo",
+          es: "Demo en vivo"
         },
         "demo_p": {
-          en: 'Exactly how a customer goes from "I\'m looking for a jacket" → checkout.',
-          es: 'Exactamente cómo un cliente va de "estoy buscando una campera" → al checkout.'
+          en: "This is the real assistant, running on a demo clothing store with six products. Ask for a winter jacket and follow it through to checkout. The checkout is simulated: no order is created and no payment is taken.",
+          es: "Este es el asistente real, funcionando sobre una tienda de ropa de demostración con seis productos. Pedí una campera de invierno y seguí la conversación hasta el checkout. El checkout es simulado: no se crea ningún pedido ni se cobra nada."
         },
-        "focus_h2": {
-          en: "What we focus on",
-          es: "En qué nos enfocamos"
+        "demo_fullscreen": {
+          en: "Open the demo in a full window",
+          es: "Abrí la demo en una ventana completa"
         },
-        "focus_p2": {
-          en: "High-intent customers already asking about products — we convert the chats that should already be sales, without replacing your support team.",
-          es: "Clientes con intención de compra que ya preguntan por productos — convertimos los chats que ya deberían ser ventas, sin reemplazar a tu equipo de soporte."
+        "about_h2": {
+          en: "About this project",
+          es: "Sobre este proyecto"
         },
-        "cta_h2": {
-          en: "See this on your store",
-          es: "Mirá esto en tu tienda"
+        "about_p1": {
+          en: "Sella was my first AI product, built between March and June 2026. While researching how online stores in Uruguay and Argentina sell through chat, I saw that most chatbots answered questions but did little to close a sale. I built this prototype and showed it to potential customers. It did not reach paying customers, and development stopped in June 2026.",
+          es: "Sella fue mi primer producto de IA, desarrollado entre marzo y junio de 2026. Investigando cómo venden por chat las tiendas online de Uruguay y Argentina, vi que la mayoría de los chatbots respondían preguntas pero hacían poco por cerrar la venta. Construí este prototipo y se lo mostré a potenciales clientes. No llegó a tener clientes pagos y el desarrollo se detuvo en junio de 2026."
         },
-        "cta_p": {
-          en: "In 10 minutes I'll show you how this works with your products and your current chat flow.",
-          es: "En 10 minutos te muestro cómo funciona con tus productos y tu flujo de chat actual."
+        "built_h3": {
+          en: "Built",
+          es: "Construido"
         },
-        "cta_core": {
-          en: "<strong>If it doesn't clearly increase your conversion from chat, you don't move forward.</strong>",
-          es: "<strong>Si no te aumenta claramente la conversión desde el chat, no avanzás.</strong>"
+        "built_li1": {
+          en: "This landing page, in English and Spanish",
+          es: "Esta página, en inglés y en español"
+        },
+        "built_li2": {
+          en: "The live web demo, powered by Claude, with streamed replies",
+          es: "La demo web en vivo, con Claude y respuestas en tiempo real"
+        },
+        "built_li3": {
+          en: "A demo catalog and a simulated checkout page",
+          es: "Un catálogo de demostración y una página de checkout simulada"
+        },
+        "planned_h3": {
+          en: "Planned, not built",
+          es: "Planificado, no construido"
+        },
+        "planned_li1": {
+          en: "WhatsApp and other messaging channels",
+          es: "WhatsApp y otros canales de mensajería"
+        },
+        "planned_li2": {
+          en: "Connection to a real store's catalog",
+          es: "Conexión con el catálogo de una tienda real"
+        },
+        "planned_li3": {
+          en: "Payments and order management",
+          es: "Pagos y gestión de pedidos"
+        },
+        "about_btn": {
+          en: "Visit facundofranco.com",
+          es: "Visitá facundofranco.com"
+        },
+        "about_notes": {
+          en: "Read the project notes",
+          es: "Leé las notas del proyecto (en inglés)"
         },
         "footer_tagline": {
           en: "Convert. Close. Repeat.",
           es: "Convertí. Cerrá. Repetí."
+        },
+        "footer_credit": {
+          en: "A prototype by",
+          es: "Un prototipo de"
         }
       };
 
@@ -290,7 +314,7 @@
       function syncDemoLang(lang) {
         var f = document.getElementById("demoFrame");
         if (f && f.contentWindow) {
-          f.contentWindow.postMessage({ type: "sella-lang", lang: lang }, "*");
+          f.contentWindow.postMessage({ type: "sella-lang", lang: lang }, window.location.origin);
         }
       }
 
@@ -322,19 +346,20 @@
         try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
       }
 
-      // Respect a saved choice; default to English when none exists.
+      // Precedence: ?lang= in the URL, then a saved choice, then English.
       var saved = "en";
       try {
+        var q = new URLSearchParams(window.location.search).get("lang");
         var s = localStorage.getItem(STORAGE_KEY);
-        if (s === "en" || s === "es") saved = s;
+        if (q === "en" || q === "es") saved = q;
+        else if (s === "en" || s === "es") saved = s;
       } catch (e) {}
 
-      // Initial load: serve the demo in the saved language with no flash.
-      // For ES, add ?lang=es so the iframe reads it on first paint; EN is the
-      // static default (no reload). Re-sync via postMessage once it loads.
+      // Serve the demo in the right language on first paint, then keep it in
+      // sync via postMessage once it loads.
       var demoFrame = document.getElementById("demoFrame");
       if (demoFrame) {
-        if (saved === "es") demoFrame.src = "./demo.html?lang=es";
+        if (saved === "es") demoFrame.src = "/demo.html?lang=es";
         demoFrame.addEventListener("load", function () {
           syncDemoLang(currentLang);
         });

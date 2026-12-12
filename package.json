@@ -1,17 +1,19 @@
 {
   "name": "ai-sales-assistant",
   "version": "1.0.0",
-  "description": "AI Sales Assistant — multi-store deployable",
+  "description": "Sella prototype: landing page, web demo and first chat server",
   "main": "server/chatbot.mjs",
   "type": "module",
   "scripts": {
     "start": "node server/chatbot.mjs",
-    "dev": "node --watch server/chatbot.mjs"
+    "dev": "node --watch server/chatbot.mjs",
+    "serve": "npx --yes serve public"
   },
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
     "openai": "^6.32.0"
-  }
+  },
+  "private": true
 }

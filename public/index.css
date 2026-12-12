@@ -517,3 +517,109 @@ li:last-child { margin-bottom: 0; }
   .logo-name   { font-size: 18px; }
   .nav-cta     { font-size: 12.5px; }
 }
+
+/* ─── Numbered steps ──────────────────────────────────────────────── */
+.steps {
+  list-style: none;
+  counter-reset: step;
+  padding: 0;
+  margin: 0;
+}
+
+.steps li {
+  counter-increment: step;
+  padding-left: 34px;
+}
+
+.steps li::before {
+  content: counter(step);
+  width: 22px;
+  height: 22px;
+  top: 1px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(185, 168, 255, 0.95);
+  background: rgba(124, 92, 252, 0.14);
+  border: 1px solid rgba(124, 92, 252, 0.3);
+}
+
+.section-close { margin-top: 20px; }
+
+.section > p + .phone-mockup { margin-top: 24px; }
+
+.demo-alt {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.demo-alt a,
+.footer-credit a {
+  color: rgba(185, 168, 255, 0.9);
+  text-decoration: none;
+}
+
+.demo-alt a:hover,
+.footer-credit a:hover { color: var(--text); text-decoration: underline; }
+
+/* ─── About: built vs planned ─────────────────────────────────────── */
+.scope {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.scope-col {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 22px;
+}
+
+.muted-list li { color: var(--muted); }
+.muted-list li::before { content: "○"; color: rgba(255, 255, 255, 0.3); font-size: 11px; top: 3px; }
+
+#about p { max-width: 760px; }
+
+/* ─── Footer credit ───────────────────────────────────────────────── */
+.footer-credit {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+  display: flex;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.footer-credit .footer-link { display: inline; font-size: 13px; }
+
+/* ─── Keyboard focus ──────────────────────────────────────────────── */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid rgba(185, 168, 255, 0.9);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.btn:focus-visible { border-radius: 999px; }
+
+#demo { scroll-margin-top: 72px; }
+
+@media (max-width: 768px) {
+  .scope { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .btn:hover { transition: none; transform: none; }
+}
+
+/* Small phones: the builder link lives in About and the footer instead */
+@media (max-width: 420px) {
+  .nav-cta { display: none; }
+}

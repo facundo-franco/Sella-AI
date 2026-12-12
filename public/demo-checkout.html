@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Demo Checkout — Sella</title>
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <title>Demo checkout: Sella</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -132,6 +133,7 @@
       margin-bottom: 16px;
     }
 
+    .pay-btn:disabled { opacity: 0.6; box-shadow: none; }
     .back {
       display: inline-block;
       font-size: 13px;
@@ -159,14 +161,14 @@
       <div class="spec" id="specSize"></div>
     </div>
     <p class="note" id="note"></p>
-    <button type="button" class="pay-btn" id="payBtn">Complete purchase</button>
-    <a class="back" href="./demo.html" id="backLink">← Back to the demo</a>
+    <button type="button" class="pay-btn" id="payBtn" disabled>Payment disabled in this demo</button>
+    <a class="back" href="/#demo" id="backLink">← Back to Sella</a>
   </div>
 
   <script>
     (function () {
       // Mirror of the agent's demo catalog (slug → name/price). Keep in sync
-      // with sella-agent/index.js CATALOG.
+      // with the CATALOG in the sella-agent repository (index.js).
       var CATALOG = {
         "puffer-oversize":    { name: "Puffer Oversize Jacket", price: 89.99 },
         "bomber-urban":       { name: "Urban Bomber Jacket",    price: 74.99 },
@@ -183,23 +185,23 @@
 
       var I18N = {
         en: {
-          title: "Demo Checkout — Sella",
+          title: "Demo checkout: Sella",
           badge: "Demo checkout",
           color: "Color",
           size: "Size",
-          note: "Demo checkout — this is where your customer completes the purchase in a real store. Payment, shipping and order confirmation would happen right here.",
-          pay: "Complete purchase",
-          back: "← Back to the demo",
+          note: "This is a simulated checkout. In a real store, the customer would pay and confirm the order here. No order is created and no payment is taken.",
+          pay: "Payment disabled in this demo",
+          back: "← Back to Sella",
           unknown: "Your selected product"
         },
         es: {
-          title: "Checkout de demo — Sella",
+          title: "Checkout de demo: Sella",
           badge: "Checkout de demo",
           color: "Color",
           size: "Talle",
-          note: "Checkout de demostración — acá es donde tu cliente completa la compra en una tienda real. El pago, el envío y la confirmación del pedido pasarían justo acá.",
-          pay: "Completar compra",
-          back: "← Volvé a la demo",
+          note: "Este es un checkout simulado. En una tienda real, acá el cliente pagaría y confirmaría el pedido. No se crea ningún pedido ni se cobra nada.",
+          pay: "Pago desactivado en esta demo",
+          back: "← Volver a Sella",
           unknown: "El producto que elegiste"
         }
       };

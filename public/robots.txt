@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /demo-checkout
+
+Sitemap: https://sellahq.com/sitemap.xml
